@@ -81,14 +81,20 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { title: "iBia | Intelligent Financial Operations" },
+      {
+        name: "description",
+        content: "Intelligent accounting, complete financial intelligence and professional audit.",
+      },
+      { name: "author", content: "eStore700 Limited" },
+      { property: "og:title", content: "iBia | Intelligent Financial Operations" },
+      {
+        property: "og:description",
+        content: "Intelligent accounting, complete financial intelligence and professional audit.",
+      },
+      { property: "og:site_name", content: "iBia" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@Lovable" },
     ],
     links: [
       {

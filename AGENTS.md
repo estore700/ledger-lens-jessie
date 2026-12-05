@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep the public iBia experience at `/`, with presentation-only sections and a local plan catalog, so it remains transferable without dashboard or backend dependencies.
